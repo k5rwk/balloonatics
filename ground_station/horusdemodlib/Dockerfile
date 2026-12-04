@@ -24,5 +24,5 @@ RUN unzip -q /tmp/server.zip -d /tmp && mv /tmp/horusdemodlib-${SERVER_REF} /src
 
 FROM ${HORUS_IMAGE}
 # Overlay server.py and demod.py from the tcp-demod branch.
-COPY --from=server-src /src-server/horusdemodlib/demod.py /src-server/horusdemodlib/server.py \
+COPY --from=server-src /src-server/horusdemodlib/demod.py /src-server/horusdemodlib/server.py /src-server/horusdemodlib/horusudp.py \
      /usr/local/lib/python3.11/dist-packages/horusdemodlib/
