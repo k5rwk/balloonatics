@@ -11,7 +11,7 @@
 # because that branch carries the non-blocking-accept fix and related changes
 # that are not yet in the upstream release that :latest tracks.
 
-ARG SERVER_REF=636c2dffc0e6a5760d882a4e917492a4c26de66d
+ARG SERVER_REF=e68a4444cbdda68996f82df1bdb9bd861707f6e3
 ARG HORUS_IMAGE=ghcr.io/projecthorus/horusdemodlib:latest
 
 FROM debian:bookworm-slim AS server-src
